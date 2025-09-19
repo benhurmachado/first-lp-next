@@ -23,16 +23,24 @@ export function Hero(){
                 <article className='grid grid-cols-1 lg:grid-cols-2 gap-8'>
 
                     <div className='space-y-6'>
-                        <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-10">
+                        <h1 
+                        className="text-3xl md:text-4xl lg:text-5xl font-bold leading-10"
+                        data-aos="fade-down"
+                        >
                             Seu pet merece cuidado, carinho e atenção especial.
                         </h1>
-                        <p className="lg:text-lg">
+                        <p 
+                        className="lg:text-lg"
+                        data-aos="fade-left"
+                        >
                             Oferecemos os melhores serviços para garantis o bem-estar e a
                             felicidade do seu amigo de quatro patas.
                         </p>
                         <div className="flex">
-                            <a 
-                            href="aaaa"
+                            <a
+                            data-aos="fade-right" 
+                            href={`https://wa.me/55549992345899?text=Olá vim pelo site e gostaria de mais informações`}
+                            target='_blank'
                             className="bg-green-500 px-5 py-2 gap-2 rounded-md font-semibold flex items-center justify-center"
                             >
                                 <WhatsappLogoIcon className='w-5 h-5'/>

@@ -56,7 +56,9 @@ export function Services(){
                                         <span>{item.duration}</span>
                                     </div>
                                     <div>
-                                        <a href="#"
+                                        <a 
+                                        href={`https://wa.me/55549992345899?text=Olá vim pelo site e gostaria de mais informações sobre ${item.title}`}
+                                        target='_blank'
                                             className='flex items-center justify-center gap-2 hover:bg-red-500 px-4 py-1 rounded-md duration-300'
                                         >
                                             <WhatsappLogoIcon className='w-5 h-5'/>

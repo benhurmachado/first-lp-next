@@ -1,5 +1,6 @@
 import Image from "next/image"
 import { arrBrands } from "../_utils/arrBrands"
+import { FacebookLogoIcon, InstagramLogoIcon } from "@phosphor-icons/react/dist/ssr"
 
 const brands = arrBrands
 
@@ -30,6 +31,48 @@ export function Footer(){
                         ))}
                     </div>
                 </div>
+
+                <footer className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12 mt-5">
+                    <div>
+                        <h3 className="text-2xl font-semibold mb-2">Pet Shop</h3>
+                        <p>Cuidando do seu melhor amigo com amor e dedicação</p>
+                        <a 
+                        href={`https://wa.me/55549992345899?text=Olá vim pelo site e gostaria de mais informações`}
+                        target='_blank'
+                        className="bg-green-500 px-4 py-2 rounded-md mt-4"
+                        >
+                            Contato via Whatsapp
+
+                        </a>
+                    </div>
+                    <div>
+                        <h3 className="text-2xl font-semibold mb-2">Contatos</h3>
+                        <p>Email: email@email.com</p>
+                        <p>Telefone: (54) 999999999</p>
+                        <p>Endereco: Rua Bairro Cidade Estado</p>
+                    </div>
+                    <div>
+                        <h3 className="text-2xl font-semibold mb-2">Redes Sociais</h3>
+                        <div className="flex gap-4">
+                            <a 
+                            href=""
+                            target="_blank"
+                            className="bg-blue-500 px-4 py-2 rounded-md mt-4"
+                            >
+                             <FacebookLogoIcon className="w-8 h-8"/>   
+                            </a>
+                            <a 
+                            href=""
+                            target="_blank"
+                            className="bg-pink-500 px-4 py-2 rounded-md mt-4"
+                            >
+                             <InstagramLogoIcon className="w-8 h-8"/>   
+                            </a>
+                        </div>
+                    </div>
+
+                </footer>
+
             </div>
         </section>
     )
