@@ -2,6 +2,7 @@ import { WhatsappLogoIcon } from '@phosphor-icons/react/dist/ssr'
 import dogImage from '../../../public/hero-dog.webp'
 import catImage from '../../../public/cat-hero.png'
 import Image from 'next/image'
+// import { InputList } from './inputList'
 
 export function Hero(){
     return(
@@ -18,6 +19,9 @@ export function Hero(){
                 />
                 <div className='absolute inset-0 bg-black opacity-40 md:hidden'></div>
             </div>
+            {/* <div>
+                <InputList/>
+            </div> */}
 
             <div className='container mx-auto pt-16 pb-16 md:pb-0 px-4 relative'>
                 <article className='grid grid-cols-1 lg:grid-cols-2 gap-8'>
@@ -39,7 +43,7 @@ export function Hero(){
                         <div className="flex">
                             <a
                             data-aos="fade-right" 
-                            href={`https://wa.me/55549992345899?text=Olá vim pelo site e gostaria de mais informações`}
+                            href={`https://wa.me/999999999999?text=Olá vim pelo site e gostaria de mais informações`}
                             target='_blank'
                             className="bg-green-500 px-5 py-2 gap-2 rounded-md font-semibold flex items-center justify-center"
                             >

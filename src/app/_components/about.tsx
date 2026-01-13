@@ -58,7 +58,7 @@ export function About(){
 
                         <div className="flex gap-2">
                             <a 
-                            href={`https://wa.me/55549992345899?text=Olá vim pelo site e gostaria de mais informações`}
+                            href={`https://wa.me/999999999999?text=Olá vim pelo site e gostaria de mais informações`}
                             target='_blank'
                             className="bg-[#E84C3D] text-white flex items-center justify-center w-fit px-5 py-2 gap-2 rounded-md">
                                 <WhatsappLogoIcon className='w-5 h-5'/>

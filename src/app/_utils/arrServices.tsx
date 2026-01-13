@@ -1,6 +1,7 @@
 import { Home, Scissors, Stethoscope, Syringe, Truck } from "lucide-react";
+import { ServicesType } from "../types/utilsTypes";
 
-export const arrServices = [
+export const arrServices: ServicesType[] = [
 {
     title: "Banho e Tosa",
     description: "Cuidados completos para o seu pet: banho relaxante, tosa higiênica e estética, finalização com perfume suave e carinho especial.",
@@ -41,5 +42,4 @@ export const arrServices = [
     icon: <Truck />,
     linkText: "Olá, vi no site sobre Pet Shop Delivery e gostaria de mais informações."
 }
-
 ]

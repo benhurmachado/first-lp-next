@@ -1,6 +1,7 @@
 import { UserIcon } from "lucide-react"
+import { ReviewType } from "../types/utilsTypes"
 
-export const arrReviews = [
+export const arrReviews: ReviewType[] = [
 {
     name: "Carolina Azevedo",
     description: "Tutora da Mel e do Max",
